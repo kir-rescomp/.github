@@ -37,7 +37,7 @@
 <!-- ORG-STATS:START -->
 ### 📊 Organisation Stats for **kir-rescomp**
 
-<p align="center"><a href="https://github.com/kir-rescomp?tab=repositories"><img alt="Repos - 44" src="https://img.shields.io/badge/Repos-44-0a84ff?style=for-the-badge&logo=github" /></a> <img alt="Commits - 3,543" src="https://img.shields.io/badge/Commits-3%2C543-10b981?style=for-the-badge" /> <img alt="Issues (open) - 5" src="https://img.shields.io/badge/Issues%20(open)-5-f59e0b?style=for-the-badge" /> <img alt="PRs (open) - 1" src="https://img.shields.io/badge/PRs%20(open)-1-8b5cf6?style=for-the-badge" /> <img alt="Stars - 5" src="https://img.shields.io/badge/Stars-5-14b8a6?style=for-the-badge&logo=github" /> <img alt="Forks - 5" src="https://img.shields.io/badge/Forks-5-06b6d4?style=for-the-badge&logo=github" /></p>
+<p align="center"><a href="https://github.com/kir-rescomp?tab=repositories"><img alt="Repos - 44" src="https://img.shields.io/badge/Repos-44-0a84ff?style=for-the-badge&logo=github" /></a> <img alt="Commits - 3,550" src="https://img.shields.io/badge/Commits-3%2C550-10b981?style=for-the-badge" /> <img alt="Issues (open) - 5" src="https://img.shields.io/badge/Issues%20(open)-5-f59e0b?style=for-the-badge" /> <img alt="PRs (open) - 1" src="https://img.shields.io/badge/PRs%20(open)-1-8b5cf6?style=for-the-badge" /> <img alt="Stars - 5" src="https://img.shields.io/badge/Stars-5-14b8a6?style=for-the-badge&logo=github" /> <img alt="Forks - 5" src="https://img.shields.io/badge/Forks-5-06b6d4?style=for-the-badge&logo=github" /></p>
 
 <div align="center">
 <table>
@@ -48,26 +48,26 @@
 </thead>
 <tbody>
 <tr><td>📦 Repositories</td><td align="right"><code>44</code></td></tr>
-<tr><td>🧭 Commits (default branches)</td><td align="right"><code>3,543</code></td></tr>
+<tr><td>🧭 Commits (default branches)</td><td align="right"><code>3,550</code></td></tr>
 <tr><td>🐞 Issues — Open</td><td align="right"><code>5</code></td></tr>
 <tr><td>✅ Issues — Closed</td><td align="right"><code>37</code></td></tr>
 <tr><td>🔁 PRs — Open</td><td align="right"><code>1</code></td></tr>
 <tr><td>🧹 PRs — Closed</td><td align="right"><code>3</code></td></tr>
-<tr><td>🎉 PRs — Merged</td><td align="right"><code>935</code></td></tr>
+<tr><td>🎉 PRs — Merged</td><td align="right"><code>936</code></td></tr>
 <tr><td>⭐ Stars</td><td align="right"><code>5</code></td></tr>
 <tr><td>🍴 Forks</td><td align="right"><code>5</code></td></tr>
 </tbody>
 </table>
 </div>
-<sub>Updated: 2026-12-17 09:59:16.307 UTC</sub>
+<sub>Updated: 2026-12-18 09:45:58.588 UTC</sub>
 
 <details>
 <summary><b>⭐ Top repositories by commits</b></summary>
 
 | Repository | Commits | Open Issues | Open PRs | Stars | Forks |
 |---|---:|---:|---:|---:|---:|
-| [kir-researchcomp-hub](https://github.com/kir-rescomp/kir-researchcomp-hub) | 635 | 0 | 0 | 2 | 0 |
-| [.github](https://github.com/kir-rescomp/.github) | 580 | 0 | 0 | 0 | 1 |
+| [kir-researchcomp-hub](https://github.com/kir-rescomp/kir-researchcomp-hub) | 641 | 0 | 0 | 2 | 0 |
+| [.github](https://github.com/kir-rescomp/.github) | 581 | 0 | 0 | 0 | 1 |
 | [kir-easybuild](https://github.com/kir-rescomp/kir-easybuild) | 385 | 0 | 0 | 0 | 0 |
 | [training-intro-to-git-github](https://github.com/kir-rescomp/training-intro-to-git-github) | 260 | 0 | 0 | 0 | 0 |
 | [training-basics-python-packaging](https://github.com/kir-rescomp/training-basics-python-packaging) | 132 | 0 | 0 | 0 | 0 |
